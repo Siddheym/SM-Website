@@ -1,0 +1,4 @@
+# Files GitHub should ignore (not part of the website)
+.claude/
+# Kept off the live site for now; delete this line to publish it
+pratatva/
