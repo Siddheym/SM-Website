@@ -1,4 +1,9 @@
 # Files GitHub should ignore (not part of the website)
 .claude/
-# Kept off the live site for now; delete this line to publish it
+# Kept off the live site for now; delete a line to publish that folder
 pratatva/
+vnurture/
+# Private working files, never published
+reports/
+research_notes/
+canva-design.skill
