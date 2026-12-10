@@ -1,0 +1,10 @@
+// Cloudflare settings for the SM International website.
+// The site is plain files (index.html + logos), so there is nothing to build:
+// Cloudflare serves the files in this folder as they are.
+{
+  "name": "sm-international",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": "./"
+  }
+}

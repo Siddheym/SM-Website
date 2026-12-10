@@ -1,0 +1,15 @@
+# Files in this folder that Cloudflare should NOT put on the website
+.git
+.gitignore
+.gitattributes
+.assetsignore
+wrangler.jsonc
+.wrangler
+.claude
+node_modules
+pratatva
+vnurture
+reports
+research_notes
+canva-design.skill
+exports

@@ -1,5 +1,7 @@
 # Files GitHub should ignore (not part of the website)
 .claude/
+.wrangler/
+node_modules/
 # Kept off the live site for now; delete a line to publish that folder
 pratatva/
 vnurture/
@@ -7,3 +9,4 @@ vnurture/
 reports/
 research_notes/
 canva-design.skill
+exports/
