@@ -253,7 +253,7 @@
   .backing h3 { margin-top: auto; padding-top: 1.25rem; border-top: 1px solid var(--hair); font-size: 1rem; font-weight: 600; }
 
   /* Partners */
-  .partners { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; margin-top: 4rem; }
+  .partners { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 4rem; }
   .partners li { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; padding: 2rem 1rem; background: var(--soft); border-radius: var(--radius); font-weight: 500; font-size: 0.95rem; }
   .partners li:has(.partner-link) { padding: 0; }
   .partner-logo {
@@ -319,7 +319,7 @@
   @media (max-width: 960px) {
     .nav nav { gap: 1.25rem; }
     .figures { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .partners { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .backing { grid-template-columns: 1fr 1fr; }
     .backing li:first-child { grid-column: 1 / -1; }
   }
@@ -345,7 +345,6 @@
     .card { padding: 1.75rem 1.5rem; }
     .backing li { padding: 1.75rem; }
     .partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .partners li:last-child { grid-column: 1 / -1; }
     .foundation-grid { grid-template-columns: 1fr; gap: 1.5rem; }
     .timeline li { grid-template-columns: 1fr; gap: 0.15rem; padding-bottom: 1.75rem; }
     .timeline li::before { top: 0.35rem; }
@@ -370,10 +369,10 @@
 
 <!--
   LOGOS: every box with class "logo-tile" is a space for a logo.
-  Tiles that still show letters (KB Fruits) have no logo file yet.
-  To add one, put the image in the logos folder (for example logos/kb-fruits.png)
+  If a tile ever shows letters instead of a logo, there is no logo file for it yet.
+  To add one, put the image in the logos folder (for example logos/new-partner.png)
   and replace the letters inside the tile with:
-  <img src="logos/kb-fruits.png" alt="">
+  <img src="logos/new-partner.png" alt="">
 -->
 
 <header class="nav">
@@ -615,7 +614,6 @@
         <li><a class="partner-link" href="https://studentslanding.com" target="_blank" rel="noopener"><span class="partner-logo"><img src="logos/students-landing.jpg" alt="" style="--z:1.3"></span>Students Landing</a></li>
         <li><a class="partner-link" href="https://landingrealty.com" target="_blank" rel="noopener"><span class="partner-logo"><img class="fill" src="logos/landing-realty-group.png" alt="" style="--z:1.3"></span>Landing Realty Group</a></li>
         <li><a class="partner-link" href="https://eduwave.ai" target="_blank" rel="noopener"><span class="partner-logo"><img src="logos/eduwave-ai.webp" alt="" style="--z:1.1"></span>Eduwave AI</a></li>
-        <li><a class="partner-link" href="https://kaybeeexports.com/fruits/" target="_blank" rel="noopener"><span class="partner-logo">KB</span>KB Fruits</a></li>
         <li><span class="partner-logo"><img src="logos/route-monkey.webp" alt="" style="--z:2"></span>Route Monkey</li>
       </ul>
     </div>
