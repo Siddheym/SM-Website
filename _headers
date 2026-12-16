@@ -1,0 +1,15 @@
+# Security instructions Cloudflare sends to visitors' browsers with every page.
+# Plain-English meaning of each line:
+#   Strict-Transport-Security : always use the secure (https) version for the next year
+#   Content-Security-Policy   : only run code and load files from this site and Google Fonts
+#   X-Frame-Options           : other websites may not show this site inside theirs
+#   X-Content-Type-Options    : browsers must not guess file types
+#   Referrer-Policy           : share only the site name, not full page addresses, when visitors click out
+#   Permissions-Policy        : the site never uses camera, microphone or location
+/*
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
